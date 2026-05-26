@@ -1,0 +1,12 @@
+pandas 
+lxml
+html5lib 
+beautifulsoup4
+requests
+playwright
+cloudscraper
+soccerdata
+scipy
+matplotlib
+seaborn
+numpy
